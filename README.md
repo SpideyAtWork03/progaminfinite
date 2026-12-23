@@ -1,2 +1,2 @@
 # progaminfinite
-Talha Khan — Senior Game Developer - Software Engineer. Unity/C# portfolio and selected game projects.
+Talha Khan — Senior Unity Developer / Unity Lead. Unity/C# portfolio and selected game projects.
