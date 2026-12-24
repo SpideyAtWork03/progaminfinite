@@ -220,7 +220,6 @@ details[open]>summary>span:last-child{color:var(--accent)}
 .architecture-flow strong{display:block;font-size:18px;margin-bottom:8px}
 .architecture-flow span{display:block;font-size:16px;line-height:1.7;color:var(--soft)}
 .case-result{padding-block:20px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.case-section .booster-heading{font-size:20px;font-weight:500;letter-spacing:0;margin-top:24px}
 .case-next{display:flex;flex-wrap:wrap;column-gap:32px;row-gap:12px;padding-bottom:28px;border-bottom:1px solid var(--line)}
 .case-next>.eyebrow{flex-basis:100%;margin:0}
 @media(max-width:1050px){.case-wrap{padding-inline:30px}.case-layout{grid-template-columns:160px minmax(0,1fr);gap:28px}.case-notes{grid-template-columns:1fr;gap:24px}}
