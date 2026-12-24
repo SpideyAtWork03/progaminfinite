@@ -129,6 +129,7 @@ details[open]>summary>span:last-child{color:var(--accent)}
 .skill-row[open] summary>span:last-child{font-size:0}
 .skill-row[open] summary>span:last-child:after{content:"−";font-size:23px}
 .skill-row>p{color:var(--soft);font-size:16px;padding:0 0 25px;line-height:1.75}
+.skill-row>p:not(:last-child){padding-bottom:10px}
 .job{display:grid;grid-template-columns:190px 1fr;gap:38px;padding:34px 0;border-top:1px solid var(--line)}
 .job-date{font-size:16px;font-weight:500}
 .job-date>span{display:block;color:var(--soft);font-size:14px;margin-top:7px}
