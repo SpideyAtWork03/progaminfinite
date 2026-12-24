@@ -115,6 +115,9 @@ details[open]>summary>span:last-child{color:var(--accent)}
 .about-lead{font-size:23px;line-height:1.6}
 .about-layout>div{color:var(--soft)}
 .about-layout>div p+p{margin-top:18px}
+.about-ai{margin-top:44px;padding-top:32px;border-top:1px solid var(--line)}
+.about-ai-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:26px 36px;margin-top:22px}
+.about-ai-grid p{color:var(--soft);font-size:16px;line-height:1.7;margin-top:8px}
 .skills-intro{display:flex;justify-content:space-between;gap:20px;align-items:center;margin-bottom:24px;color:var(--soft)}
 .skills-intro .text-link{flex-shrink:0}
 .skills-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 34px}
