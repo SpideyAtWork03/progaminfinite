@@ -144,6 +144,8 @@ details[open]>summary>span:last-child{color:var(--accent)}
 .education h3{font-size:23px}
 .education p:not(.eyebrow){color:var(--soft);margin-top:8px;font-size:16px}
 .education>span{font-size:16px}
+.education+.education{margin-top:32px}
+.education p.built-with{font-size:15px;color:var(--accent)}
 .contact{display:grid;grid-template-columns:1fr 1fr;gap:50px}
 .contact h2{max-width:10ch}
 .contact h2+p{color:var(--soft);margin-top:22px}
