@@ -134,6 +134,7 @@ details[open]>summary>span:last-child{color:var(--accent)}
 .job-content .career-path{font-size:15px;color:var(--accent)!important;margin-bottom:16px}
 .job-content ul{color:var(--soft);padding-left:20px;margin:16px 0 0}
 .job-content li+li{margin-top:10px}
+.job-content li strong{color:var(--ink);font-weight:600}
 .job-content .text-link{margin-top:19px}
 .education{border-top:1px solid var(--line);display:grid;grid-template-columns:190px 1fr auto;gap:38px;padding-top:32px;align-items:start}
 .education h3{font-size:23px}
