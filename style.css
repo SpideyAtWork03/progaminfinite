@@ -264,3 +264,12 @@ details[open]>summary>span:last-child{color:var(--accent)}
 @media(max-width:1050px){.current-project>.project-copy>p:last-child{grid-column:1/-1}.concept-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.collection-heading{display:block}.collection-heading>p{max-width:none;margin-top:14px}.concept-collection>summary{padding-inline:24px}.collection-content{padding:24px}}
 @media(max-width:480px){.concept-collection>summary{padding-inline:18px;font-size:16px}.collection-label{gap:4px 12px}.collection-content{padding:22px 18px}.concept-grid{gap:10px}.concept-grid span{padding:10px;font-size:15px}.concept-grid small{font-size:14px}.collection-heading h4{font-size:22px}}
+/* Featured case study on the Balanstein card */
+.case-study-links>.case-feature{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto auto 1fr;gap:10px 54px;border-bottom:1px solid var(--line)}
+.case-study-links>.case-feature+a{border-left:0}
+.case-feature>.case-link-art{grid-row:1/-1;margin-bottom:0}
+.case-feature>:not(.case-link-art){grid-column:2}
+.case-feature>.eyebrow{margin-top:14px}
+@media(max-width:760px){.case-study-links>.case-feature{display:flex;gap:10px;border-bottom:0}.case-feature>.case-link-art{margin-bottom:8px}.case-feature>.eyebrow{margin-top:0}}
+/* The pixel font draws 5 like 9 and ~ like a minus sign, so figures that need them use the main font */
+.figures-plain strong{font-family:"Space Grotesk",Arial,sans-serif;font-weight:600;letter-spacing:-.03em}
